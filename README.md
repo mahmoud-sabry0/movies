@@ -2,6 +2,10 @@
 
 A React movie browsing app powered by [The Movie Database (TMDB) API](https://www.themoviedb.org/documentation/api). Browse popular movies, search by title, page through results, and open a details page for any movie — with content shown in Arabic.
 
+**Live demo:** [mahmoud-sabry0.github.io/movies](https://mahmoud-sabry0.github.io/movies/)
+
+![Movies App screenshot](screenshot.png)
+
 ## Features
 
 - 🔥 Browse **popular movies** from TMDB
@@ -82,3 +86,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 ## Author
 
 **Mahmoud Sabry** — [GitHub](https://github.com/mahmoud-sabry0)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
